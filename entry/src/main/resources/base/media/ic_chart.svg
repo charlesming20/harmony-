@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="100%" height="100%" rx="20" fill="#1b1b25"/>
+  <g transform="translate(60,80)">
+    <rect x="0" y="0" width="480" height="440" rx="18" fill="#2a2a2a"/>
+    <text x="36" y="56" fill="#fff" font-size="36" font-family="Segoe UI, Helvetica, Arial">世界排行榜</text>
+
+    <!-- 折线图样式 -->
+    <g transform="translate(36,110)">
+      <polyline points="0,150 60,110 120,140 180,60 240,100 300,40" fill="none" stroke="#7bd389" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="150" r="8" fill="#7bd389"/>
+      <circle cx="60" cy="110" r="8" fill="#7bd389"/>
+      <circle cx="120" cy="140" r="8" fill="#7bd389"/>
+      <circle cx="180" cy="60" r="8" fill="#7bd389"/>
+      <circle cx="240" cy="100" r="8" fill="#7bd389"/>
+      <circle cx="300" cy="40" r="8" fill="#7bd389"/>
+
+      <!-- 横轴 -->
+      <line x1="-10" y1="180" x2="360" y2="180" stroke="#444" stroke-width="2"/>
+    </g>
+
+    <!-- 装饰图标（地球） -->
+    <g transform="translate(368,12)" fill="#7bd389">
+      <circle cx="24" cy="24" r="24" opacity="0.08"/>
+      <path d="M24 6c7 0 12 4 12 10s-5 10-12 10S12 23 12 17 17 6 24 6z"/>
+    </g>
+  </g>
+</svg>

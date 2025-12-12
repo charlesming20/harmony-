@@ -1,0 +1,51 @@
+# 构建文件
+build/
+*.hprof
+*.apk
+*.hap
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.save
+
+# IDE 文件
+.idea/
+*.iml
+*.iws
+*.ipr
+.gradle/
+.DS_Store
+*.swp
+*.swo
+
+# 本地配置文件
+local.properties
+config.xml
+
+# DevEco Studio 特定文件
+.devecostudio/
+.hvigor/
+.hvigorfile.ts
+
+# Node.js 依赖
+node_modules/
+npm-debug.log*
+
+# 系统文件
+Thumbs.db
+
+# 鸿蒙特定文件
+*.app
+*.debug
+*.release

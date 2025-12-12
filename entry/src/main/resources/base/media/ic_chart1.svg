@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="100%" height="100%" rx="20" fill="#1b1b25"/>
+  <g transform="translate(60,80)">
+    <rect x="0" y="0" width="480" height="440" rx="18" fill="#2a2a2a"/>
+    <text x="36" y="56" fill="#fff" font-size="36" font-family="Segoe UI, Helvetica, Arial">中国排行榜</text>
+
+    <!-- 简单柱状图 -->
+    <g transform="translate(36,110)">
+      <rect x="0" y="150" width="40" height="30" rx="6" fill="#ff7c44"/>
+      <rect x="60" y="90" width="40" height="90" rx="6" fill="#ffb86b"/>
+      <rect x="120" y="50" width="40" height="130" rx="6" fill="#ffd27f"/>
+      <rect x="180" y="20" width="40" height="160" rx="6" fill="#ffd27f"/>
+      <rect x="240" y="80" width="40" height="100" rx="6" fill="#ffb86b"/>
+      <rect x="300" y="120" width="40" height="60" rx="6" fill="#ff7c44"/>
+
+      <!-- 横轴 -->
+      <line x1="-10" y1="220" x2="360" y2="220" stroke="#444" stroke-width="2"/>
+    </g>
+
+    <!-- 装饰图标（音符） -->
+    <g transform="translate(360,16)" fill="#ffd27f">
+      <circle cx="28" cy="28" r="24" opacity="0.08"/>
+      <path d="M42 18v54c0 6-6 10-12 8-6-2-10-8-8-14 2-6 8-10 14-8V12h6z" fill="#ffd27f"/>
+    </g>
+  </g>
+</svg>

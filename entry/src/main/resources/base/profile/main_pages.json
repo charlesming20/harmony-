@@ -1,0 +1,22 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Play",
+    "pages/Play_down",
+    "pages/Welcom",
+    "pages/login0",
+    "pages/yin_si",
+    "pages/help",
+    "pages/comments",
+    "pages/tui_jian",
+    "pages/SearchResult",
+    "pages/DailyRecommend",
+    "pages/MyFavorites",
+    "pages/RoseliaPlaylist",
+    "pages/Register",
+    "pages/ProfileDetail",
+    "pages/History",
+    "pages/ChinaChart",
+    "pages/GlobalChart"
+  ]
+}

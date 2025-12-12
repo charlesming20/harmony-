@@ -1,0 +1,27 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    }
+  ,{
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },{
+      "name": "EntryAbility_label",
+      "value": "Music"
+    },
+    {
+      "name": "media_permission",
+      "value": "用于访问媒体文件"
+    },
+    {
+      "name": "internet_permission",
+      "value": "用于访问网络"
+    },
+    {
+      "name": "distributed_datasync_permission",
+      "value": "用于数据同步"
+    }
+  ]
+}
